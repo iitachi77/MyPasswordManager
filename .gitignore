@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Testing & Coverage
+.coverage
+.pytest_cache/
+htmlcov/
+tests/output/
+
+# Logs
+*.log
+
+# Sensitive Vault Data (if stored locally)
+*.dat
+*.json
+!composer.json
+!package.json
+!emergency_recovery.json # Only if you want to keep the template, but usually ignore
+.lockout_state.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp

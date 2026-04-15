@@ -1,0 +1,13 @@
+cryptography>=42.0.0
+argon2-cffi>=23.1.0
+pyperclip>=1.8.2
+customtkinter>=5.2.1
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+qrcode>=7.4.2
+Pillow>=10.1.0
+
+# Optional: For Google Drive backup support, uncomment these:
+# google-auth-oauthlib>=1.0.0
+# google-auth-httplib2>=0.2.0
+# google-api-python-client>=2.90.0
